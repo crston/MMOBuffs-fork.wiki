@@ -1,3 +1,8 @@
+MMOBuffs — Unofficial Wiki (Overview)
+
+Welcome to the unofficial documentation for MMOBuffs and its modern 1.21+ Fork.
+The original official documentation no longer exists, so this Wiki fully restores every feature, command, and configuration.
+
 📘 What is MMOBuffs?
 
 MMOBuffs is a high-performance, customizable status effect system for Minecraft servers.
