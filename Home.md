@@ -1,27 +1,24 @@
 📘 What is MMOBuffs?
 
-MMOBuffs is a high-performance, fully customizable player status effect system for Minecraft servers.
-It allows servers to create advanced buff/debuff mechanics through simple configuration files.
+MMOBuffs is a high-performance, customizable status effect system for Minecraft servers.
 
-MMOBuffs supports:
+It allows you to create:
 
-Stacking behavior
+Stacking buffs & debuffs
 
 Timed or permanent effects
 
-Stat modifiers (MythicLib, AureliumSkills, etc.)
+Stat modifiers (MythicLib, AureliumSkills, custom stats)
 
-Icons via custom fonts
+Icon-based visual effects via custom fonts
 
-BossBar, ActionBar, and other UI displays
+BossBar, ActionBar, and UI displays
 
-PlaceholderAPI integration
+Event-triggered effects (attack, hurt, combat)
 
-Event-based triggers (attack, hurt, combat)
+On-the-fly stat buffs (in the Fork version)
 
-Dynamic “on-the-fly” stat buffs (Fork only)
-
-Effects are defined in effects.yml:
+Effects are defined in simple YAML (effects.yml):
 
 strong:
   display-name: "Strong"
@@ -34,15 +31,15 @@ strong:
 🚀 Key Features
 ✔ Fully Custom Buff System
 
-Define any effect you want: stats, icons, duration, text, stacking rules, triggers, and more.
+Define stats, icons, text formatting, stacking rules, triggers, and more.
 
 ✔ MythicLib / AureliumSkills Integration
 
-Effects modify real attributes: damage, health, crit chance, movement speed, strength, and more.
+Applies buffs directly into attribute systems (damage, speed, strength, defense, health, etc.).
 
 ✔ Multiple Stack Behaviors
 
-Choose how effects accumulate:
+Supports six official stack types:
 
 NORMAL
 
@@ -58,63 +55,85 @@ COMBAT
 
 ✔ Permanent & Temporary Effects
 
-Apply effects through commands, scripts, plugins, or YAML.
+Effects can be applied through commands, events, or configuration.
 
-✔ BossBar / ActionBar Display
+✔ BossBar / ActionBar UI
 
-Effects can be shown using glyph-based icons and custom UI.
+Clean effect visualization using custom glyph icons.
 
 ✔ On-the-Fly Stat Buffs (Fork Only)
 
-Create stat buffs without defining them in YAML:
+Create and apply buffs instantly without writing YAML:
 
 /mmobuff give Varus attack_damage 5 ADD 10 -s
 
 ✔ PlaceholderAPI Support
 
-Use effects in scoreboards, HUDs, menus, and more.
+Placeholders for duration, stacks, icon rendering, lists, and more.
 
 📦 File Structure
 
-After running MMOBuffs, your plugin folder looks like:
+After installing MMOBuffs, you will see:
 
 /plugins/MMOBuffs/
  ├─ config.yml
  ├─ effects.yml
  ├─ lang/
  ├─ fonts/
- └─ data/        # (Fork or compatible addons)
+ └─ data/        # Fork-only or additional addons
 
-config.yml — Global settings
 
-Font, UI, stat handler, sorting
+config.yml → Global settings
+effects.yml → All effect definitions
+lang/ → Language files
+fonts/ → Custom font JSON
+data/ → Permanent effect storage (Fork)
 
-effects.yml — Effect definitions
-
-Stats, stacks, icons, triggers
-
-lang/ — Messages
-fonts/ — Custom font JSON files (glyph icons)
-data/ — Persistent effects (Fork)
 📄 Wiki Index
 
-This wiki is divided into multiple detailed pages:
+This Wiki is divided into multiple pages:
 
-Home (Overview) ← You are here
+1. Home (Overview)
 
-General introduction to MMOBuffs.
+General introduction to MMOBuffs. (You are here)
 
-effects.yml — Effect Definitions
+2. effects.yml — Effect Definitions
 
-Full syntax for creating buffs: names, stacks, stats, icons, triggers, etc.
+Full syntax for:
 
-config.yml — Global Settings
+display-name
 
-Resource pack, font, UI settings, stat handler rules.
+description
 
-Stack Types
+stacks
 
-Explains all types:
+stack-type
+
+stats
+
+icon
+
+display rules
+
+3. config.yml — Global Settings
+
+Explains:
+
+Resource pack
+
+Font
+
+BossBar
+
+Sorting
+
+Duration formatting
+
+Stat handler default
+
+4. Stack Types
+
+Detailed documentation of all official stack types:
 
 NORMAL
 
@@ -128,42 +147,78 @@ HURT
 
 COMBAT
 
-Commands
+5. Commands
 
-All available commands and flags:
+Details:
 
-give
+/mmobuff give
 
-permanent
+/mmobuff permanent
 
-clear
+/mmobuff clear
 
-list
+/mmobuff list
 
-stack
+/mmobuff stack
 
-time
+/mmobuff time
 
-reload
+/mmobuff reload
 
--s (silent)
+-s silent flag
 
-Stats & Handlers
+On-the-fly stat buff syntax
 
-How stat keys work (MythicLib, AureliumSkills), value types, percentages.
+6. Stats & Handlers
 
-Resource Pack / Icons System
+Explains:
 
-How <icon> works, how to set up custom fonts, glyph usage.
+MythicLib stat keys
 
-PlaceholderAPI
+AureliumSkills stat keys
 
-List of all buff placeholders: duration, stacks, icons, lists, active checks.
+Value types (%, flat, multiplier)
 
-Permanent Effects
+Default handler behavior
 
-How permanent effects work, how to add/remove/store them.
+7. Resource Pack / Icon System
 
-Developer API (Optional)
+Covers:
 
-Java integration, listeners, and custom methods for plugins.
+\uE000 private unicode glyphs
+
+Creating custom icons
+
+Adding font providers
+
+How <icon> works
+
+8. PlaceholderAPI Support
+
+Lists all placeholders for:
+
+duration
+
+stacks
+
+status
+
+icons
+
+effect lists
+
+9. Permanent Effects
+
+Explains:
+
+Permanent effect storage
+
+How to apply
+
+How to remove
+
+Persistence rules
+
+10. Developer API (Optional)
+
+Listeners, integration points, and programming examples.
