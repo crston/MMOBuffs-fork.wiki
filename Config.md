@@ -1,8 +1,9 @@
 📘 Overview
 
-config.yml defines global behavior for MMOBuffs, including:
+config.yml defines the global behavior of MMOBuffs.
+It controls:
 
-Resource pack and font settings
+Resource pack & font settings
 
 BossBar UI configuration
 
@@ -12,9 +13,9 @@ Stat handler defaults
 
 Duration formatting
 
-Versioning
+Config versioning
 
-This page explains every option in the default file.
+This page explains every option included in the default file.
 
 🗂 File Structure
 
@@ -44,7 +45,7 @@ shorten-duration-display: true
 config-version: 3
 
 
-Below is a detailed explanation of each field.
+Below is an explanation of each field.
 
 🎨 Resource Pack Settings
 resource-pack:
@@ -53,17 +54,16 @@ resource-pack:
 
 enabled
 
-true → forces the plugin to load glyphs (icons) from a custom font
+true → MMOBuffs loads custom font glyphs.
 
-Required for <icon> rendering in effect displays
+Required for <icon> rendering.
 
-Set false if you do not use glyph-based icons
+false → icons will not display properly.
 
 font
 
-Name of the font used for MMOBuffs glyphs.
-
-Must match the font declared in the server resource pack:
+Name of the font used for MMOBuffs icons.
+Must match:
 
 assets/mmobuffs/font/default.json
 
@@ -74,7 +74,7 @@ Example glyphs:
 \uE025
 \uE040
 
-📊 Boss Bar Display
+📊 BossBar Display
 bossbar-display:
   enabled: true
   update-ticks: 20
@@ -86,35 +86,35 @@ bossbar-display:
 
 enabled
 
-Enables the BossBar UI for buffs.
+Enables or disables the BossBar buff UI.
 
 update-ticks
 
-How often the BossBar updates.
+How often the BossBar refreshes.
 
 20 ticks = 1 second
 
-Smaller values = smoother animation but more CPU usage
+Lower values update quicker but use more CPU
 
 display-when-empty
 
-false: hide the BossBar when no effects are active
+false → BossBar hides when no effects are active
 
-true: always show it
+true → BossBar stays visible at all times
 
 effect-separator
 
-The text placed between effect displays in the BossBar.
+Character(s) placed between buff icons.
 
 Examples:
 
-" "     -> normal spacing
-" | "   -> line divider
-" • "   -> bullet style
+" "
+" | "
+" • "
 
 color
 
-BossBar color. Valid values:
+BossBar color:
 
 white, purple, yellow, green, red, blue, pink
 
@@ -131,26 +131,25 @@ notched_20
 value
 
 Default bar progress (0.0–1.0).
-Most servers keep this at 0.
+Most servers leave this at 0.
 
 🧮 Stat Handler Settings
 stat-handler:
   default: mythiclib
 
 
-Defines the handler used when no handler prefix is given in effects.yml.
+Determines which stat system MMOBuffs uses when no handler is provided.
 
-Example:
-
+Example
 stats:
   attack_damage: 3
 
 
-This becomes:
+Interpreted as:
 
 mythiclib:attack_damage: 3
 
-Supported handlers:
+Supported handlers
 
 mythiclib (recommended)
 
@@ -161,34 +160,31 @@ sorting:
   duration-ascending: true
 
 
-Determines how effects are sorted when displayed in the UI.
+Controls how effects appear in UI lists.
 
-duration-ascending: true
+true → shortest remaining time appears first
 
-Shortest remaining duration appears first
+false → longest duration displays first
 
-Longest duration appears last
-
-Useful for “timed effect bars”.
+Useful for timed HUD displays.
 
 ⏱ Duration Display Format
 shorten-duration-display: true
 
+If true:
 
-If true, duration uses a shortened format:
+Duration appears in short form:
 
 1m30s
-
 45s
-
 2m
 
-If false, plugin may use longer formats like:
+If false:
+
+Longer time formats may be used:
 
 1:30
-
 0:45
-
 2:00
 
 🔐 Version Control
@@ -196,30 +192,30 @@ config-version: 3
 
 
 Used internally to detect outdated configs.
-Do not modify this unless the plugin specifically requires it.
+Do not modify this manually.
 
 ✔ Summary
 
-This file controls:
+config.yml controls:
 
 UI style
 
-Font and icon rendering
+Font/icon rendering
 
-BossBar
+BossBar behavior
 
-Stat processing
+Stat processing logic
 
-Sorting rules
+Sorting order
 
-Display formatting
+Duration formatting
 
-Most servers only need to modify:
+Most servers only adjust:
 
-resource-pack
+resource-pack.enabled
 
-bossbar colors and overlays
+bossbar-display colors
 
-stat-handler default
+stat-handler.default
 
-Everything else works well at defaults.
+Everything else works well at default values.
