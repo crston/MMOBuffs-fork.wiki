@@ -1,26 +1,22 @@
 📘 Overview
 
-config.yml defines the global behavior of MMOBuffs.
-It controls:
+config.yml controls the global behavior of MMOBuffs, including:
 
-Resource pack & font settings
+Resource pack & font loading
 
-BossBar UI configuration
+BossBar appearance
 
-Sorting rules
+Effect sorting rules
 
-Stat handler defaults
+Default stat handler
 
 Duration formatting
 
-Config versioning
+Configuration versioning
 
-This page explains every option included in the default file.
+This page explains each section with code + bullet descriptions.
 
 🗂 File Structure
-
-A standard config.yml looks like:
-
 resource-pack:
   enabled: true
   font: "mmobuffs:default"
@@ -44,34 +40,31 @@ shorten-duration-display: true
 
 config-version: 3
 
-
-Below is an explanation of each field.
-
 🎨 Resource Pack Settings
 resource-pack:
   enabled: true
   font: "mmobuffs:default"
 
+
 enabled
 
-true → MMOBuffs loads custom font glyphs.
+Enables glyph icons <icon>
 
-Required for <icon> rendering.
+true = use custom font from resource pack
 
-false → icons will not display properly.
+false = icons will not render properly
 
 font
 
-Name of the font used for MMOBuffs icons.
-Must match:
-
+The font namespace: must exist at
 assets/mmobuffs/font/default.json
 
-
-Example glyphs:
+Used to display unicode-based icons such as:
 
 \uE021
+
 \uE025
+
 \uE040
 
 📊 BossBar Display
@@ -84,74 +77,68 @@ bossbar-display:
   overlay: "progress"
   value: 0
 
+
 enabled
 
-Enables or disables the BossBar buff UI.
+Turns the BossBar UI on/off
 
 update-ticks
 
-How often the BossBar refreshes.
+How often to refresh the BossBar
 
-20 ticks = 1 second
-
-Lower values update quicker but use more CPU
+20 = once per second
 
 display-when-empty
 
-false → BossBar hides when no effects are active
+false: hide when no effects
 
-true → BossBar stays visible at all times
+true: always visible
 
 effect-separator
 
-Character(s) placed between buff icons.
+Text between effect icons
 
-Examples:
-
-" "
-" | "
-" • "
+" " / " | " / " • "
 
 color
-
-BossBar color:
 
 white, purple, yellow, green, red, blue, pink
 
 overlay
 
-BossBar style:
-
 progress
-notched_6
-notched_10
-notched_12
-notched_20
+
+notched_6, notched_10, notched_12, notched_20
 
 value
 
-Default bar progress (0.0–1.0).
-Most servers leave this at 0.
+BossBar fill percentage (0.0–1.0)
+
+Usually kept at 0
 
 🧮 Stat Handler Settings
 stat-handler:
   default: mythiclib
 
 
-Determines which stat system MMOBuffs uses when no handler is provided.
+default
 
-Example
+Used when no handler is specified in effects.yml
+
+Example:
+
 stats:
   attack_damage: 3
 
 
-Interpreted as:
+becomes
 
 mythiclib:attack_damage: 3
 
-Supported handlers
 
-mythiclib (recommended)
+Supported handlers:
+
+mythiclib
 
 aureliumskills
 
@@ -160,62 +147,58 @@ sorting:
   duration-ascending: true
 
 
-Controls how effects appear in UI lists.
+duration-ascending: true
 
-true → shortest remaining time appears first
+Effects with the least time remaining appear first
 
-false → longest duration displays first
-
-Useful for timed HUD displays.
+Ideal for HUD / BossBar sorting
 
 ⏱ Duration Display Format
 shorten-duration-display: true
 
-If true:
 
-Duration appears in short form:
+true:
 
-1m30s
-45s
-2m
+Short format:
 
-If false:
+1m30s, 45s, 2m
 
-Longer time formats may be used:
+false:
 
-1:30
-0:45
-2:00
+Traditional format:
+
+1:30, 0:45, 2:00
 
 🔐 Version Control
 config-version: 3
 
 
-Used internally to detect outdated configs.
-Do not modify this manually.
+Internal version check
+
+Do not change manually
 
 ✔ Summary
 
-config.yml controls:
+config.yml governs:
 
-UI style
+UI appearance
 
-Font/icon rendering
+Icon/font system
 
 BossBar behavior
 
-Stat processing logic
+Stat handling
 
-Sorting order
+Effect sorting
 
 Duration formatting
 
-Most servers only adjust:
+Most users only modify:
 
-resource-pack.enabled
+Resource pack settings
 
-bossbar-display colors
+BossBar display
 
-stat-handler.default
+Default stat handler
 
-Everything else works well at default values.
+Everything else works well by default.
