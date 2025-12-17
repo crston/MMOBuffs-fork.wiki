@@ -94,20 +94,6 @@ It provides a flexible way to create <strong data-start="317" data-end="335">cus
 </li>
 </ul>
 <hr data-start="2172" data-end="2175">
-<h1 data-start="2177" data-end="2192">📄 Wiki Index</h1>
-<div class="_tableContainer_1rjym_1"><div tabindex="-1" class="group _tableWrapper_1rjym_13 flex w-fit flex-col-reverse">
-Page | Description
--- | --
-1. Overview (Home) | You are here
-2. effects.yml — Effect Definitions | Syntax for defining effects, stats, icons, stacks
-3. config.yml — Global Settings | Resource pack config, bossbar display, sorting
-4. Stack Types | NORMAL, CASCADING, TIMESTACK, ATTACK, HURT, COMBAT
-5. Commands | give, permanent, clear, list, stack, time, reload
-6. Stats & Handlers | MythicLib, AureliumSkills, default handler
-7. Resource Pack / Icons System | Glyphs, fonts, unicode ranges, icon usage
-8. PlaceholderAPI Support | Duration, stacks, icons, lists, active checks
-9. Permanent Effects | Storage, behavior, management
-10. Developer API (Optional) | Listeners, integration tips
 
 </div></div>
 <hr data-start="2983" data-end="2986">
