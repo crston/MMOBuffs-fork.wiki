@@ -155,10 +155,7 @@ crit_power | Critical hit multiplier (%)
 <p data-start="3555" data-end="3560"><code data-start="3555" data-end="3560">SET</code></p>
 </li>
 </ul>
-<h3 data-start="3562" data-end="3574">Example:</h3>
-<pre class="overflow-visible!" data-start="3576" data-end="3686"><div class="contain-inline-size rounded-2xl relative bg-token-sidebar-surface-primary"><div class="sticky top-9"><div class="absolute end-0 bottom-0 flex h-9 items-center pe-2"><div class="bg-token-bg-elevated-secondary text-token-text-secondary flex items-center gap-4 rounded-sm px-2 font-sans text-xs"></div></div></div><div class="overflow-y-auto p-4" dir="ltr"><code class="whitespace-pre!"><span><span>/mmobuff give Varus attack_damage 1 ADD 10
-/mmobuff give Varus movement_speed 10s ADD 10% MULTIPLY 1.2
-</span></span></code></div></div></pre>
+
 <p data-start="3688" data-end="3715">Permanent on-the-fly buffs:</p>
 <pre class="overflow-visible!" data-start="3717" data-end="3763"><div class="contain-inline-size rounded-2xl relative bg-token-sidebar-surface-primary"><div class="sticky top-9"><div class="absolute end-0 bottom-0 flex h-9 items-center pe-2"><div class="bg-token-bg-elevated-secondary text-token-text-secondary flex items-center gap-4 rounded-sm px-2 font-sans text-xs"></div></div></div><div class="overflow-y-auto p-4" dir="ltr"><code class="whitespace-pre!"><span><span>/mmobuff permanent Varus defense ADD 5
 </span></span></code></div></div></pre>
