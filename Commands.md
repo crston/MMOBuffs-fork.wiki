@@ -31,8 +31,6 @@ time
 
 reload
 
-This page explains each action, its arguments, and example usage — including on-the-fly stat buffs (Fork-only) and the silent flag -s.
-
 🟦 /mmobuff give — Apply a Temporary Effect
 
 Applies a temporary effect to a player.
