@@ -15,16 +15,6 @@ This behavior is controlled by the <code data-start="343" data-end="355">stack-t
 </span></span></code></div></div></pre>
 <p data-start="583" data-end="649">There are <strong data-start="593" data-end="621">six official stack types</strong>, each with unique behavior.</p>
 <hr data-start="651" data-end="654">
-<h1 data-start="656" data-end="674">🔍 Summary Table</h1>
-<div class="_tableContainer_1rjym_1"><div tabindex="-1" class="group _tableWrapper_1rjym_13 flex w-fit flex-col-reverse">
-Stack Type | stacking flag | Description
--- | -- | --
-NORMAL | true | Standard stat stacking (linear scaling).
-CASCADING | true | Progressive stacking; each stack amplifies the effect more strongly.
-TIMESTACK | false | Duration stacking; reapplying increases remaining time.
-ATTACK | false | Triggers or stacks when the holder attacks.
-HURT | false | Triggers or stacks when the holder takes damage.
-COMBAT | false | Active or modified based on combat state.
 
 </div></div>
 <hr data-start="4466" data-end="4469">
