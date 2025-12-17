@@ -137,20 +137,6 @@ It provides customizable buffs and debuffs with:</p>
 </ul>
 <p data-start="1962" data-end="2030">All powered by a lightweight engine designed for RPG-style gameplay.</p>
 <hr data-start="2032" data-end="2035">
-<h1 data-start="2037" data-end="2052">📄 Wiki Index</h1>
-<div class="_tableContainer_1rjym_1"><div tabindex="-1" class="group _tableWrapper_1rjym_13 flex w-fit flex-col-reverse">
-Page | Description
--- | --
-Overview (Home) | You are here.
-effects.yml | How to define effects: names, stats, icons, stack rules.
-config.yml | Global options: resource pack, font, bossbar, sorting, handler.
-Stack Types | NORMAL, CASCADING, TIMESTACK, ATTACK, HURT, COMBAT.
-Commands | give, permanent, clear, list, stack, time, reload, -s.
-Stats & Handlers | MythicLib / AureliumSkills syntax, percentages.
-Resource Pack System | Glyph icons, custom fonts, unicode usage.
-PlaceholderAPI | Duration, stacks, icons, lists, effect checks.
-Permanent Effects | Storage, removal, cross-server persistence.
-Developer API (Optional) | Hooks, listeners, integration.
 
 </div></div>
 <hr data-start="2811" data-end="2814">
