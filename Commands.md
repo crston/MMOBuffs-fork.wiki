@@ -97,15 +97,3 @@ Examples
 
 Permanent on-the-fly stat buff (Fork Only)
 /mmobuff permanent <player> <stat-key> <operation> <value> [<operation> <value> ...] [-s]
-
-Examples
-/mmobuff permanent Varus attack_damage ADD 5
-/mmobuff permanent Varus movement_speed MULTIPLY 1.3 -s
-
-Permanent effects persist across:
-
-player relogs
-
-world changes
-
-server switches (if sync is enabled)
