@@ -41,8 +41,8 @@ MMOBuffs supports two types of give:
 /mmobuff give <player> <effect-id> <duration> [-s]
 
 Examples
-/mmobuff give Varus strong 10s
-/mmobuff give Varus speedy 5s -s
+/mmobuff give Varus strong 10
+/mmobuff give Varus speedy 5 -s
 
 
 Duration formats supported:
@@ -69,8 +69,9 @@ MULTIPLY
 SET
 
 Examples
-/mmobuff give Varus attack_damage 1 ADD 10
-/mmobuff give crston amulet1 1 ADD 10 -s
+/mmobuff give crston amulet1 1 SET 1 SET
+Silent
+/mmmobuff give crston amulet1 1 SET 1 SET -s
 
 Notes
 
