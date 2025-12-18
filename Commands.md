@@ -70,7 +70,6 @@ SET
 
 Examples
 /mmobuff give Varus attack_damage 1 ADD 10
-/mmobuff give Varus movement_speed 10s ADD 10% MULTIPLY 1.2
 /mmobuff give crston amulet1 1 ADD 10 -s
 
 Notes
