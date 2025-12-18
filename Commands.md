@@ -44,15 +44,6 @@ Examples
 /mmobuff give Varus strong 10
 /mmobuff give Varus speedy 5 -s
 
-
-Duration formats supported:
-
-10s — seconds
-
-2m — minutes
-
-100t — ticks (1 tick = 1/20 sec)
-
 2) Give an on-the-fly stat buff (Fork Only)
 
 No configuration required.
