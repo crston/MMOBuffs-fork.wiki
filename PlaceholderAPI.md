@@ -1,8 +1,8 @@
 <html>
 <body>
 <!--StartFragment--><html><head></head><body><h2 data-path-to-node="2" style="font-family: &quot;Google Sans&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">PlaceholderAPI Integration</h2><p data-path-to-node="3" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">MMOBuffs supports <b data-path-to-node="3" data-index-in-node="18" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">PlaceholderAPI</b> to display buff information in any plugin that supports placeholders (e.g., Tab, Scoreboards, Chat).</p><h3 data-path-to-node="4" style="font-family: &quot;Google Sans&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">General Format</h3><p style="padding-top: 0px; padding-bottom: 0px; font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">All placeholders follow this pattern:</p><p style="padding-top: 0px; padding-bottom: 0px; font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">%mmobuffs_&lt;option&gt;_&lt;effect_id&gt;%</p><h3 data-path-to-node="6" style="font-family: &quot;Google Sans&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">Basic Placeholders</h3><p data-path-to-node="7" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">These placeholders return general information about a specific effect.</p>
+
 Placeholder | Description | Return Example
--- | -- | --
 
 
 %mmobuffs_name_<id>% | The display name of the effect. | Strength II
