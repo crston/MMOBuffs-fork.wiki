@@ -4,6 +4,7 @@
 Placeholder | Description | Return Example
 -- | -- | --
 
+
 %mmobuffs_name_<id>% | The display name of the effect. | Strength II
 
 %mmobuffs_has_<id>% | Whether the player has the effect. | true / false
