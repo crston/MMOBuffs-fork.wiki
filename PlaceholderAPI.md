@@ -14,11 +14,18 @@ Placeholder | Description | Return Example
 </body>
 
 `%mmobuffs_name_id%    Displays the name of the buff.`
+
 `%mmobuffs_has_id%    Check if player has the buff (true/false).`
+
 `%mmobuffs_duration_id%    Formatted time remaining.`
+
 `%mmobuffs_seconds_id%    Seconds remaining (raw number).`
+
 `%mmobuffs_stacks_id%    Current stack count.`
+
 `%mmobuffs_maxstacks_id%    Max possible stacks for this buff.`
+
 `%mmobuffs_value_stat_id%    Current value of a specific stat within the buff.`
+
 `%mmobuffs_basevalue_stat_id%    Configured base value of a stat.`
 </html>
